@@ -221,3 +221,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# LTspice generated files
+*.log
+*.net
+*.raw
+MCP6001.txt
