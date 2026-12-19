@@ -234,3 +234,5 @@ MCP6001.txt
 fp-info-cache
 *.lck
 _autosave-*
+
+.history
