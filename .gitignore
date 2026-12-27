@@ -236,3 +236,5 @@ fp-info-cache
 _autosave-*
 
 .history
+
+_restore_backup*/

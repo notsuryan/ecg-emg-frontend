@@ -76,7 +76,16 @@
           "width": 0.0
         }
       ],
-      "drc_exclusions": [],
+      "drc_exclusions": [
+        [
+          "silk_edge_clearance|108500000|101600000|54aeec3e-81a9-431d-ac4e-78bce59314f6|61a8ad61-a4c9-4852-9128-85b3d779407b",
+          ""
+        ],
+        [
+          "silk_edge_clearance|108500000|96400000|54aeec3e-81a9-431d-ac4e-78bce59314f6|faef4b7b-9ce3-4b58-b300-4869a6d97819",
+          ""
+        ]
+      ],
       "meta": {
         "version": 2
       },
@@ -560,7 +569,7 @@
     "last_paths": {
       "idf": "",
       "netlist": "",
-      "plot": "",
+      "plot": "gerbers/",
       "specctra_dsn": "",
       "step": "",
       "vrml": ""

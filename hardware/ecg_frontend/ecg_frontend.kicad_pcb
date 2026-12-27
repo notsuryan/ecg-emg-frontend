@@ -54,8 +54,8 @@
 			(layerselection 0x00000000_00000000_55555555_5755f5ff)
 			(plot_on_all_layers_selection 0x00000000_00000000_00000000_00000000)
 			(disableapertmacros no)
-			(usegerberextensions no)
-			(usegerberattributes yes)
+			(usegerberextensions yes)
+			(usegerberattributes no)
 			(usegerberadvancedattributes yes)
 			(creategerberjobfile yes)
 			(dashed_line_dash_ratio 12)
@@ -79,12 +79,12 @@
 			(hidednponfab no)
 			(sketchdnponfab yes)
 			(crossoutdnponfab yes)
-			(subtractmaskfromsilk no)
+			(subtractmaskfromsilk yes)
 			(outputformat 1)
 			(mirror no)
-			(drillshape 1)
+			(drillshape 0)
 			(scaleselection 1)
-			(outputdirectory "")
+			(outputdirectory "gerbers/")
 		)
 	)
 	(footprint "TestPoint:TestPoint_Keystone_5000-5004_Miniature"
@@ -239,7 +239,7 @@
 		(descr "SOIC, 8 Pin (JEDEC MS-012AA, https://www.analog.com/media/en/package-pcb-resources/package/pkg_pdf/soic_narrow-r/r_8.pdf)")
 		(tags "SOIC SO")
 		(property "Reference" "U2"
-			(at 0 -3.4 0)
+			(at -0.975 -4.345 0)
 			(layer "F.SilkS")
 			(uuid "01d16200-33b8-4f90-8cab-fe6ea20a3b6b")
 			(effects
@@ -627,7 +627,7 @@
 		(descr "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor handsolder")
 		(property "Reference" "R13"
-			(at 0 -1.65 0)
+			(at 3.25 -0.75 0)
 			(layer "F.SilkS")
 			(uuid "1ade6dec-c7f0-4b17-ba8f-4b80b6a53146")
 			(effects
@@ -1101,7 +1101,7 @@
 		(descr "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor handsolder")
 		(property "Reference" "R3"
-			(at 0 -1.65 0)
+			(at 0.25 1.75 0)
 			(layer "F.SilkS")
 			(uuid "6bfee057-3ce2-4a75-8bd5-d7b0957b9b59")
 			(effects
@@ -1259,7 +1259,7 @@
 		(descr "Keystone THM Miniature Test Point 5000-5004, http://www.keyelco.com/product-pdf.cfm?p=1309")
 		(tags "Through Hole Mount Test Points")
 		(property "Reference" "TP5"
-			(at 0 -2.5 0)
+			(at -3 0.5 0)
 			(layer "F.SilkS")
 			(uuid "3e4ea8e8-aa57-4cdc-a591-032443cce3e5")
 			(effects
@@ -1404,7 +1404,7 @@
 		(descr "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor handsolder")
 		(property "Reference" "R14"
-			(at 0 -1.65 0)
+			(at -3 -2 0)
 			(layer "F.SilkS")
 			(uuid "4f499203-562a-4868-bb16-3971fdadf12e")
 			(effects
@@ -1562,7 +1562,7 @@
 		(descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)")
 		(tags "capacitor handsolder")
 		(property "Reference" "C6"
-			(at 0 -1.68 0)
+			(at 2.5375 1.5 90)
 			(layer "F.SilkS")
 			(uuid "ba362b29-42f5-4e8c-9471-75aba2b07307")
 			(effects
@@ -2130,7 +2130,7 @@
 		(descr "Through hole straight pin header, 1x03, 2.54mm pitch, single row")
 		(tags "Through hole pin header THT 1x03 2.54mm single row")
 		(property "Reference" "JP3"
-			(at 0 -2.38 0)
+			(at -0.25 -4.75 0)
 			(layer "F.SilkS")
 			(uuid "b73cd01b-6843-4962-968f-b300d41a06cc")
 			(effects
@@ -2382,7 +2382,7 @@
 		(descr "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor handsolder")
 		(property "Reference" "R5"
-			(at 0 -1.65 0)
+			(at 0 -5 0)
 			(layer "F.SilkS")
 			(uuid "1ac70d5a-130b-4cd3-8203-a5751c20087f")
 			(effects
@@ -2698,7 +2698,7 @@
 		(descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)")
 		(tags "capacitor handsolder")
 		(property "Reference" "C10"
-			(at 0 -1.68 0)
+			(at -1.9625 3.75 0)
 			(layer "F.SilkS")
 			(uuid "30fd902f-136b-4289-8cfa-c7ee85e27215")
 			(effects
@@ -3014,7 +3014,7 @@
 		(descr "Through hole straight pin header, 1x03, 2.54mm pitch, single row")
 		(tags "Through hole pin header THT 1x03 2.54mm single row")
 		(property "Reference" "JP4"
-			(at 0 -2.38 0)
+			(at 0 12.5 0)
 			(layer "F.SilkS")
 			(uuid "0f769b25-9018-4b35-afde-db5e73684abe")
 			(effects
@@ -3266,9 +3266,9 @@
 		(descr "Keystone THM Miniature Test Point 5000-5004, http://www.keyelco.com/product-pdf.cfm?p=1309")
 		(tags "Through Hole Mount Test Points")
 		(property "Reference" "TP3"
-			(at 0 -2.5 0)
+			(at -2.25 0.25 90)
 			(layer "F.SilkS")
-			(uuid "30c9ab5a-3692-4ea3-b588-9427af834f1c")
+			(uuid "9f72dabf-4adb-47bf-be95-29e1d24b5105")
 			(effects
 				(font
 					(size 1 1)
@@ -3279,7 +3279,7 @@
 		(property "Value" "INAOUT"
 			(at 0 2.5 0)
 			(layer "F.Fab")
-			(uuid "77c1217a-f881-413b-8557-d44827566002")
+			(uuid "6fc129f6-632f-4421-952c-f42676fe95c9")
 			(effects
 				(font
 					(size 1 1)
@@ -3292,7 +3292,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "57764a34-4bbd-4ff2-930e-b150b261c47c")
+			(uuid "889c4ca4-bf1c-4467-8698-fa94c963d1fc")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3305,7 +3305,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "9620f3c4-c394-4c69-ac92-649bdc8b26a3")
+			(uuid "5817810c-054a-46b9-b6b1-8d370b61383e")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3411,7 +3411,7 @@
 		(descr "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor handsolder")
 		(property "Reference" "R1"
-			(at 0 -1.65 0)
+			(at -2.75 -1 180)
 			(layer "F.SilkS")
 			(uuid "48b3318c-a7b3-4df3-af45-582c16a4734b")
 			(effects
@@ -3569,7 +3569,7 @@
 		(descr "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor handsolder")
 		(property "Reference" "R8"
-			(at 0 -1.65 90)
+			(at 2.763762 -0.03095 180)
 			(layer "F.SilkS")
 			(uuid "b0e957bf-b10f-4bc5-852c-592395a03c20")
 			(effects
@@ -3727,7 +3727,7 @@
 		(descr "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor handsolder")
 		(property "Reference" "R16"
-			(at 0 -1.65 0)
+			(at 0 3.25 0)
 			(layer "F.SilkS")
 			(uuid "23daa224-290c-4109-af11-1e4eae406fa3")
 			(effects
@@ -3738,7 +3738,7 @@
 			)
 		)
 		(property "Value" "11k"
-			(at 0 1.65 0)
+			(at 0 2 0)
 			(layer "F.Fab")
 			(uuid "8bc92167-fe80-453f-9963-eb7a803aa6f1")
 			(effects
@@ -4644,7 +4644,7 @@
 		(descr "Through hole straight pin header, 1x03, 2.54mm pitch, single row")
 		(tags "Through hole pin header THT 1x03 2.54mm single row")
 		(property "Reference" "JP2"
-			(at 0 -2.38 0)
+			(at -3.5 3.75 180)
 			(layer "F.SilkS")
 			(uuid "fd451b0f-0115-4768-aac4-2fdc8855a209")
 			(effects
@@ -4896,7 +4896,7 @@
 		(descr "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor handsolder")
 		(property "Reference" "R17"
-			(at 0 -1.65 0)
+			(at -0.25 3 0)
 			(layer "F.SilkS")
 			(uuid "db5a5215-5c05-4ad7-9cef-8b237f54944a")
 			(effects
@@ -4907,7 +4907,7 @@
 			)
 		)
 		(property "Value" "11k"
-			(at 0 1.65 0)
+			(at -0.5 1.75 0)
 			(layer "F.Fab")
 			(uuid "d3a8f042-91f4-43ce-adf4-3dad87244065")
 			(effects
@@ -5054,7 +5054,7 @@
 		(descr "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor handsolder")
 		(property "Reference" "R6"
-			(at 0 -1.65 0)
+			(at 0.25 -3.75 0)
 			(layer "F.SilkS")
 			(uuid "9d777820-966b-4ba0-ab1d-64de59534f98")
 			(effects
@@ -5212,7 +5212,7 @@
 		(descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)")
 		(tags "capacitor handsolder")
 		(property "Reference" "C9"
-			(at 0 -1.68 0)
+			(at -2.2125 4.5 180)
 			(layer "F.SilkS")
 			(uuid "5706fcc3-bb50-41e3-a669-1d36bf66bb35")
 			(effects
@@ -5372,7 +5372,7 @@
 		(property "Reference" "U1"
 			(at 0 -3.5 0)
 			(layer "F.SilkS")
-			(uuid "619b12a4-cd11-4993-93ae-7ca19f123b6e")
+			(uuid "6c4cbc14-70b4-4924-95f0-ad898441889d")
 			(effects
 				(font
 					(size 1 1)
@@ -5383,7 +5383,7 @@
 		(property "Value" "MCP1700T-3302E/MB"
 			(at 0 3.5 0)
 			(layer "F.Fab")
-			(uuid "090673a8-7c63-4898-bf49-3f26ad4ce618")
+			(uuid "983a9cbc-9dc0-4c12-b3ea-3cbd6360de18")
 			(effects
 				(font
 					(size 1 1)
@@ -5396,7 +5396,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "2a35119f-1f73-487d-a00c-bef04e0ea5f0")
+			(uuid "0714ed1c-07ef-43b4-87b3-89797a948823")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5409,7 +5409,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "a6f53987-fcad-4782-9464-6e5d1885db76")
+			(uuid "6e138699-6d49-4124-83ad-4b28a2d648a7")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5646,9 +5646,9 @@
 		(descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)")
 		(tags "capacitor handsolder")
 		(property "Reference" "C7"
-			(at 0 -1.68 0)
+			(at 2.5 2 90)
 			(layer "F.SilkS")
-			(uuid "41426674-89af-4af5-978b-27025a92ed39")
+			(uuid "5b7576e7-0c48-419b-8205-4470ecdc9dab")
 			(effects
 				(font
 					(size 1 1)
@@ -5659,7 +5659,7 @@
 		(property "Value" "4.7n"
 			(at 0 1.68 0)
 			(layer "F.Fab")
-			(uuid "352fa16b-afc6-4148-a303-515f7c0304c3")
+			(uuid "6536c699-a2ba-4c1c-bbcc-d2e3271485d9")
 			(effects
 				(font
 					(size 1 1)
@@ -5671,7 +5671,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "2f2bba2c-03ef-4115-9158-5a9c1f8f2f1b")
+			(uuid "f06a6f06-93e0-4c3b-8d5a-13411d830605")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5682,7 +5682,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "18335900-8ff6-49d5-8797-11607dcd0d67")
+			(uuid "2670a2d5-a22f-490a-a5bc-07b2cdcb932c")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5804,7 +5804,7 @@
 		(descr "Through hole straight pin header, 1x03, 2.54mm pitch, single row")
 		(tags "Through hole pin header THT 1x03 2.54mm single row")
 		(property "Reference" "JP1"
-			(at 0 -2.38 0)
+			(at 2.75 1.5 90)
 			(layer "F.SilkS")
 			(uuid "d3723dd9-8c1e-4f7f-af82-32aeb3f29e15")
 			(effects
@@ -6359,7 +6359,7 @@
 		(descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)")
 		(tags "capacitor handsolder")
 		(property "Reference" "C4"
-			(at 0 -1.68 0)
+			(at -2.9625 0.5 0)
 			(layer "F.SilkS")
 			(uuid "c935455a-265c-484e-b308-822cfccd4069")
 			(effects
@@ -6517,7 +6517,7 @@
 		(descr "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor handsolder")
 		(property "Reference" "R10"
-			(at 0 -1.65 0)
+			(at 3.5 0.25 0)
 			(layer "F.SilkS")
 			(uuid "f8061c4b-288d-457b-a522-2036c278b2f5")
 			(effects
@@ -6833,7 +6833,7 @@
 		(descr "Keystone THM Miniature Test Point 5000-5004, http://www.keyelco.com/product-pdf.cfm?p=1309")
 		(tags "Through Hole Mount Test Points")
 		(property "Reference" "TP2"
-			(at 0 -2.5 0)
+			(at 2.75 1.75 0)
 			(layer "F.SilkS")
 			(uuid "f7b24571-1f85-482f-9573-865113f0d02c")
 			(effects
@@ -6978,7 +6978,7 @@
 		(descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)")
 		(tags "capacitor handsolder")
 		(property "Reference" "C2"
-			(at 0 -1.68 0)
+			(at 2.2125 1.75 0)
 			(layer "F.SilkS")
 			(uuid "987d4032-14f2-4fbf-b977-b3ed0d5b89a5")
 			(effects
@@ -7742,7 +7742,7 @@
 		(descr "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor handsolder")
 		(property "Reference" "R11"
-			(at 0 -1.65 90)
+			(at -3.25 0.5 270)
 			(layer "F.SilkS")
 			(uuid "3fc00fa2-1dfe-4cc7-81a5-049616033b21")
 			(effects
@@ -7900,7 +7900,7 @@
 		(descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)")
 		(tags "capacitor handsolder")
 		(property "Reference" "C1"
-			(at 0 -1.68 0)
+			(at -2.5 1.75 0)
 			(layer "F.SilkS")
 			(uuid "bfdf36a2-6acb-4ecb-a52d-cd840c1ec4af")
 			(effects
@@ -8449,6 +8449,54 @@
 		(fill no)
 		(layer "Edge.Cuts")
 		(uuid "54aeec3e-81a9-431d-ac4e-78bce59314f6")
+	)
+	(gr_text "Red=LA Blue=RA Black=RL\nECG/EMG Front End v1"
+		(at 109.5 115 0)
+		(layer "F.SilkS")
+		(uuid "8c283d92-b171-456a-bd68-f0d4cf6f2ddb")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "Suryan Srivastava 2026\n"
+		(at 109.75 120 0)
+		(layer "F.SilkS")
+		(uuid "540b644c-8cc4-44b9-ba45-07a15748414e")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "J1: BAT GND OUT\nTP1 3V3  TP2 VGND  TP3 INA\nTP4 GAIN  TP5 OUT  TP6/7 GND"
+		(at 142 120.75 0)
+		(layer "F.SilkS")
+		(uuid "f402fcd8-b8c9-4335-af11-b43f2186c8b0")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "JUMPERS: TOP=ECG\nBOTTOM=EMG"
+		(at 150.75 116.25 0)
+		(layer "F.SilkS")
+		(uuid "721c6ea9-3099-442d-b2c4-4aafb790a36b")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+			(justify left bottom)
+		)
 	)
 	(segment
 		(start 149.5 99.81)
